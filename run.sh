@@ -86,6 +86,13 @@ show_menu() {
     echo -e "  ${DIM}└────────────────────────────────────────────────────────────┘${RESET}"
     echo
 
+    # Tool 6 — Phone Deep Scan
+    echo -e "  ${DIM}┌────────────────────────────────────────────────────────────┐${RESET}"
+    echo -e "  ${DIM}│${RESET}  ${BYELLOW}[ 6 ]${RESET}  ${BOLD}${WHITE}PHONE DEEP SCAN${RESET}                    ${BYELLOW}● ACTIVE${RESET}    ${DIM}│${RESET}"
+    echo -e "  ${DIM}│${RESET}        ${DIM}⟫ Spam Reports  ⟫ Carrier  ⟫ Reputation  ⟫ AI${RESET}    ${DIM}│${RESET}"
+    echo -e "  ${DIM}└────────────────────────────────────────────────────────────┘${RESET}"
+    echo
+
     # Exit + bottom
     echo -e "  ${DIM}[ 0 ]  EXIT${RESET}"
     echo -e "  ${DIM}${RED}────────────────────────────────────────────────────────────${RESET}"
@@ -160,6 +167,13 @@ launch_geo() {
     python3 geo.py
 }
 
+launch_phonescan() {
+    echo -e "  ${BYELLOW}[◈]${RESET} ${BOLD}Launching Phone Deep Scan...${RESET}"
+    echo
+    sleep 0.4
+    python3 phone_scan.py
+}
+
 # ── Main loop ─────────────────────────────────────────────────────
 main() {
     check_python
@@ -179,8 +193,9 @@ main() {
             1) launch_osint    ;;
             2) launch_phone    ;;
             3) launch_password ;;
-            4) launch_phishing ;;
-            5) launch_geo      ;;
+            4) launch_phishing  ;;
+            5) launch_geo       ;;
+            6) launch_phonescan ;;
             0)
                 echo -e "  ${DIM}Exiting. Stay safe.${RESET}"
                 echo
