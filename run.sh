@@ -47,51 +47,48 @@ show_banner() {
 
 # ── Menu ──────────────────────────────────────────────────────────
 show_menu() {
-    # outer frame
-    echo -e "  ${DIM}${RED}╔══════════════════════════════════════════════════════════════╗${RESET}"
-    echo -e "  ${DIM}${RED}║${RESET}  ${BOLD}${RED}◈  SELECT A TOOL  ◈${RESET}                                         ${DIM}${RED}║${RESET}"
-    echo -e "  ${DIM}${RED}╠══════════════════════════════════════════════════════════════╣${RESET}"
-    echo -e "  ${DIM}${RED}║${RESET}                                                              ${DIM}${RED}║${RESET}"
+    echo -e "  ${BOLD}${RED}◈  SELECT A TOOL  ◈${RESET}"
+    echo -e "  ${DIM}${RED}────────────────────────────────────────────────────────────${RESET}"
+    echo
 
     # Tool 1 — OSINT
-    echo -e "  ${DIM}${RED}║${RESET}  ${DIM}┌────────────────────────────────────────────────────────┐${RESET}  ${DIM}${RED}║${RESET}"
-    echo -e "  ${DIM}${RED}║${RESET}  ${DIM}│${RESET}  ${BMAGENTA}[ 1 ]${RESET}  ${BOLD}${WHITE}OSINT FRAMEWORK${RESET}                    ${GREEN}● ACTIVE${RESET}  ${DIM}│${RESET}  ${DIM}${RED}║${RESET}"
-    echo -e "  ${DIM}${RED}║${RESET}  ${DIM}│${RESET}        ${DIM}⟫ Username  ⟫ Email  ⟫ IP  ⟫ Breach  ⟫ AI${RESET}        ${DIM}│${RESET}  ${DIM}${RED}║${RESET}"
-    echo -e "  ${DIM}${RED}║${RESET}  ${DIM}└────────────────────────────────────────────────────────┘${RESET}  ${DIM}${RED}║${RESET}"
-    echo -e "  ${DIM}${RED}║${RESET}                                                              ${DIM}${RED}║${RESET}"
+    echo -e "  ${DIM}┌────────────────────────────────────────────────────────────┐${RESET}"
+    echo -e "  ${DIM}│${RESET}  ${BMAGENTA}[ 1 ]${RESET}  ${BOLD}${WHITE}OSINT FRAMEWORK${RESET}                    ${GREEN}● ACTIVE${RESET}    ${DIM}│${RESET}"
+    echo -e "  ${DIM}│${RESET}        ${DIM}⟫ Username  ⟫ Email  ⟫ IP  ⟫ Breach  ⟫ AI${RESET}          ${DIM}│${RESET}"
+    echo -e "  ${DIM}└────────────────────────────────────────────────────────────┘${RESET}"
+    echo
 
     # Tool 2 — Phone
-    echo -e "  ${DIM}${RED}║${RESET}  ${DIM}┌────────────────────────────────────────────────────────┐${RESET}  ${DIM}${RED}║${RESET}"
-    echo -e "  ${DIM}${RED}║${RESET}  ${DIM}│${RESET}  ${BCYAN}[ 2 ]${RESET}  ${BOLD}${WHITE}PHONE INTEL${RESET}                         ${GREEN}● ACTIVE${RESET}  ${DIM}│${RESET}  ${DIM}${RED}║${RESET}"
-    echo -e "  ${DIM}${RED}║${RESET}  ${DIM}│${RESET}        ${DIM}⟫ Carrier  ⟫ Reverse  ⟫ Social  ⟫ AI${RESET}            ${DIM}│${RESET}  ${DIM}${RED}║${RESET}"
-    echo -e "  ${DIM}${RED}║${RESET}  ${DIM}└────────────────────────────────────────────────────────┘${RESET}  ${DIM}${RED}║${RESET}"
-    echo -e "  ${DIM}${RED}║${RESET}                                                              ${DIM}${RED}║${RESET}"
+    echo -e "  ${DIM}┌────────────────────────────────────────────────────────────┐${RESET}"
+    echo -e "  ${DIM}│${RESET}  ${BCYAN}[ 2 ]${RESET}  ${BOLD}${WHITE}PHONE INTEL${RESET}                         ${GREEN}● ACTIVE${RESET}    ${DIM}│${RESET}"
+    echo -e "  ${DIM}│${RESET}        ${DIM}⟫ Carrier  ⟫ Reverse  ⟫ Social  ⟫ AI${RESET}              ${DIM}│${RESET}"
+    echo -e "  ${DIM}└────────────────────────────────────────────────────────────┘${RESET}"
+    echo
 
     # Tool 3 — Password
-    echo -e "  ${DIM}${RED}║${RESET}  ${DIM}┌────────────────────────────────────────────────────────┐${RESET}  ${DIM}${RED}║${RESET}"
-    echo -e "  ${DIM}${RED}║${RESET}  ${DIM}│${RESET}  ${BYELLOW}[ 3 ]${RESET}  ${BOLD}${WHITE}PASSWORD CHECKER${RESET}                   ${CYAN}◉ LOCAL${RESET}   ${DIM}│${RESET}  ${DIM}${RED}║${RESET}"
-    echo -e "  ${DIM}${RED}║${RESET}  ${DIM}│${RESET}        ${DIM}⟫ Personal-detail simulator  ⟫ 100% offline${RESET}     ${DIM}│${RESET}  ${DIM}${RED}║${RESET}"
-    echo -e "  ${DIM}${RED}║${RESET}  ${DIM}└────────────────────────────────────────────────────────┘${RESET}  ${DIM}${RED}║${RESET}"
-    echo -e "  ${DIM}${RED}║${RESET}                                                              ${DIM}${RED}║${RESET}"
+    echo -e "  ${DIM}┌────────────────────────────────────────────────────────────┐${RESET}"
+    echo -e "  ${DIM}│${RESET}  ${BYELLOW}[ 3 ]${RESET}  ${BOLD}${WHITE}PASSWORD CHECKER${RESET}                   ${CYAN}◉ LOCAL${RESET}     ${DIM}│${RESET}"
+    echo -e "  ${DIM}│${RESET}        ${DIM}⟫ Personal-detail simulator  ⟫ 100% offline${RESET}        ${DIM}│${RESET}"
+    echo -e "  ${DIM}└────────────────────────────────────────────────────────────┘${RESET}"
+    echo
 
     # Tool 4 — Phishing
-    echo -e "  ${DIM}${RED}║${RESET}  ${DIM}┌────────────────────────────────────────────────────────┐${RESET}  ${DIM}${RED}║${RESET}"
-    echo -e "  ${DIM}${RED}║${RESET}  ${DIM}│${RESET}  ${RED}[ 4 ]${RESET}  ${BOLD}${WHITE}PHISHING BUILDER${RESET}                  ${RED}⚠ REDTEAM${RESET}  ${DIM}│${RESET}  ${DIM}${RED}║${RESET}"
-    echo -e "  ${DIM}${RED}║${RESET}  ${DIM}│${RESET}        ${DIM}⟫ Templates  ⟫ Clone URL  ⟫ Capture Server${RESET}    ${DIM}│${RESET}  ${DIM}${RED}║${RESET}"
-    echo -e "  ${DIM}${RED}║${RESET}  ${DIM}└────────────────────────────────────────────────────────┘${RESET}  ${DIM}${RED}║${RESET}"
-    echo -e "  ${DIM}${RED}║${RESET}                                                              ${DIM}${RED}║${RESET}"
+    echo -e "  ${DIM}┌────────────────────────────────────────────────────────────┐${RESET}"
+    echo -e "  ${DIM}│${RESET}  ${RED}[ 4 ]${RESET}  ${BOLD}${WHITE}PHISHING BUILDER${RESET}                  ${RED}⚠ REDTEAM${RESET}    ${DIM}│${RESET}"
+    echo -e "  ${DIM}│${RESET}        ${DIM}⟫ Templates  ⟫ Clone URL  ⟫ Capture Server${RESET}          ${DIM}│${RESET}"
+    echo -e "  ${DIM}└────────────────────────────────────────────────────────────┘${RESET}"
+    echo
 
     # Tool 5 — GeoTracker
-    echo -e "  ${DIM}${RED}║${RESET}  ${DIM}┌────────────────────────────────────────────────────────┐${RESET}  ${DIM}${RED}║${RESET}"
-    echo -e "  ${DIM}${RED}║${RESET}  ${DIM}│${RESET}  ${GREEN}[ 5 ]${RESET}  ${BOLD}${WHITE}GEOTRACKER${RESET}                         ${GREEN}● ACTIVE${RESET}  ${DIM}│${RESET}  ${DIM}${RED}║${RESET}"
-    echo -e "  ${DIM}${RED}║${RESET}  ${DIM}│${RESET}        ${DIM}⟫ Cloudflare Link  ⟫ Location Capture  ⟫ Map${RESET}    ${DIM}│${RESET}  ${DIM}${RED}║${RESET}"
-    echo -e "  ${DIM}${RED}║${RESET}  ${DIM}└────────────────────────────────────────────────────────┘${RESET}  ${DIM}${RED}║${RESET}"
-    echo -e "  ${DIM}${RED}║${RESET}                                                              ${DIM}${RED}║${RESET}"
+    echo -e "  ${DIM}┌────────────────────────────────────────────────────────────┐${RESET}"
+    echo -e "  ${DIM}│${RESET}  ${GREEN}[ 5 ]${RESET}  ${BOLD}${WHITE}GEOTRACKER${RESET}                         ${GREEN}● ACTIVE${RESET}    ${DIM}│${RESET}"
+    echo -e "  ${DIM}│${RESET}        ${DIM}⟫ Cloudflare Link  ⟫ Location Capture  ⟫ Map${RESET}      ${DIM}│${RESET}"
+    echo -e "  ${DIM}└────────────────────────────────────────────────────────────┘${RESET}"
+    echo
 
     # Exit + bottom
-    echo -e "  ${DIM}${RED}║${RESET}  ${DIM}[ 0 ]  EXIT${RESET}                                                ${DIM}${RED}║${RESET}"
-    echo -e "  ${DIM}${RED}║${RESET}                                                              ${DIM}${RED}║${RESET}"
-    echo -e "  ${DIM}${RED}╚══════════════════════════════════════════════════════════════╝${RESET}"
+    echo -e "  ${DIM}[ 0 ]  EXIT${RESET}"
+    echo -e "  ${DIM}${RED}────────────────────────────────────────────────────────────${RESET}"
     echo
 }
 
