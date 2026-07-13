@@ -4,3 +4,4 @@ pyfiglet
 ddgs
 flask
 beautifulsoup4
+phonenumbers
